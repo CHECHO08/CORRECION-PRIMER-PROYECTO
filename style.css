@@ -81,3 +81,46 @@ header {
 .spread {
     transform: translate(0);
 }
+.subtitulo {
+    text-align: center;
+    font-weight: 300;
+    color: #000000d0;
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+.contenedor-servicio {
+    border: solid thin green;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    width: 100%;
+    flex-wrap: wrap;
+}
+.contenedor-servicio img {
+    width: 45%;
+    height: auto;
+}
+
+.checklist-servicio {
+    width: 50%;
+}
+.service {
+    margin-bottom: 20px;  
+}
+
+.n-service{
+    margin-bottom: 7px;
+    color: #000000d0;
+}
+.number {
+    display: inline-block;
+    background-image: linear-gradient(to top, #a18cd1 0, #fbc2eb 100%);
+    width: 30px;
+    height: 30px;
+    color: #fff;
+    text-align: center;
+    border-radius: 50%;
+    font-weight: 700;
+    line-height: 30px;
+    margin-right: 5px;
+}
