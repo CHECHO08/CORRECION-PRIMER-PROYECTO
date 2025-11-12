@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet">
@@ -13,11 +14,11 @@
     <header class="headeer" id="inicio">
         <img src="iconos/bx-menu-alt-right.svg" class="hamburger">
         <nav class="menu-navegacion">
-            <a href="">inicio</a>
-            <a href="">Servicios</a>
-            <a href="">Portafolio</a>
-            <a href="">Expertos</a>
-            <a href="">Contacto</a>
+            <a href="#inicio">inicio</a>
+            <a href="#servicio">Servicios</a>
+            <a href="#portafolio">Portafolio</a>
+            <a href="#expertos">Expertos</a>
+            <a href="#Contactos">Contacto</a>
         </nav>
         <div class="contenedor head">
             <h1 class="titulo">El sabor nos junta, la salsa nos mueve</h1>
@@ -53,10 +54,60 @@
             </div>
             
         </section>
-        <section></section>
-        <section></section>
+        <section class="gallery" id="portafolio">
+            <div class="contenedor">
+                <h2 class="subtitulo">Galeria</h2>
+                <div class="contenedor-galeria">
+                    <img src="img/1.jpg" class="img-galeria">
+                    <img src="img/2.jpg" class="img-galeria">
+                    <img src="img/3.jpg" class="img-galeria">
+                    <img src="img/4.jpg" class="img-galeria">
+                    <img src="img/5.jpg" class="img-galeria">
+                    <img src="img/6.jpg" class="img-galeria">
+                </div>
+            </div>
+        </section>
+        <div class="image-light"> 
+    <img src="iconos/bx-x.svg" class="close">
+    <img src="" alt="Imagen de la galería" class="agregar-imagen">
+</div>
+        </section>
+        <section class="contenedor" id="expertos">
+            <h2 class="subtitulo"> Expertos en: </h2>
+            <section class="experts">
+                <div class="cont-experts">
+                    <img src="img/Pie Chart_Isometric.jpg">
+                <h3 class="n-espert">Salsas</h3>
+                </div>
+                <div class="cont-experts">
+                    <img src="img/sabor.jpg">
+                <h3 class="n-espert">Sabor</h3>
+                </div>
+                <div class="cont-experts">
+                    <img src="img/experiencias.jpg">
+                <h3 class="n-espert">experiencias</h3>
+                </div>
+            </section>
+
+        </section>
     </main>
-    <footer></footer>
+    <footer id="Contactos">
+        <div class="contenedor footer-content">
+            <div  class="contact-us">
+                <h2 class="brand">Birria y Salsa</h2>
+                <p>El sabor nos junta, la salsa nos mueve</p>
+            </div>
+            <div class="social-media">
+                <a href="https://www.instagram.com/birriaysalsa/" class="social-media-icon"><box-icon type='logo' name='instagram'></box-icon></a>
+                <a href="https://www.facebook.com/people/Birria-Salsa/61572824206641/" class="social-media-icon"><box-icon type='logo' name='facebook'></box-icon></a>
+                <a href="https://www.tiktok.com/@birria.salsa" class="social-media-icon"><box-icon name='tiktok' type='logo' ></box-icon></a>
+            </div>
+        </div>
+        <div class="line"></div>
+
+    </footer>
+    <script src="Javascript/galeria.js"></script>
     <script src="Javascript/menu.js"></script>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
 </body>
 </html>
